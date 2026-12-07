@@ -15,6 +15,11 @@ const envSchema = z.object({
   .enum(["development","production","test"])
   .default("development"),
 
+  LOG_LEVEL:z
+  .string()
+  .trim()
+  .default('debug')
+
 });
 
 

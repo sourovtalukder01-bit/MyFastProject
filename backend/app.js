@@ -8,7 +8,7 @@ import rateLimit from "express-rate-limit"
 
 import { generalLimiter,authLimiter } from "./src/middlewares/rateLimiter"
 
-
+import { logger,httpLogger } from "./src/config/logger"
 
 const app  = express();
 
@@ -30,6 +30,7 @@ app.use(express.urlencoded({
     limit:"5mb"
 }));
 
+app.use(httpLogger);
 
 app.use('/api',generalLimiter);
 app.use("/api/v1/auth",authLimiter);
