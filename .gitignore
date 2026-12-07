@@ -1,0 +1,42 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build & distribution outputs
+dist/
+build/
+out/
+.next/
+coverage/
+*.egg-info/
+
+# Logs & temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.cache
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+!vscode/extensions.json
+*.swp
